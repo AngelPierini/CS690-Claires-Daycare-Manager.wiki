@@ -2,6 +2,8 @@ This domain model represents the main objects used in the Claire's Daycare Manag
 
 ## Class Diagram
 
+This class diagram was created using Mermaid in GitHub Wiki as an equivalent visual modeling tool.
+
 ```mermaid
 classDiagram
     class Child {
