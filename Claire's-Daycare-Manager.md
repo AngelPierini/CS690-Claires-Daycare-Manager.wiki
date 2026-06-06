@@ -1,5 +1,3 @@
-# Claire's Daycare Manager
-
 ## Assigned Scenario
 
 Scenario 9 of 48: **A Day in the Life of Claire**
