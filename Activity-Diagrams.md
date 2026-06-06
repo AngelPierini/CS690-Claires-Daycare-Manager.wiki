@@ -1,5 +1,7 @@
 This page contains the activity diagrams for the main use cases in the Claire's Daycare Manager system. Each diagram shows the flow of actions between the daycare staff and the console-based application.
 
+These activity diagrams were created using Mermaid in GitHub Wiki as an equivalent visual modeling tool.
+
 ## UC-1: Check Daily Attendance
 
 ```mermaid
