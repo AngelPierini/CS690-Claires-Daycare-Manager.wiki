@@ -154,3 +154,74 @@ Non-functional requirements are listed as GitHub issues.
 * [[NFR-5: Reliable safety information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)
 * [[NFR-6: Data privacy](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)
 * [[NFR-7: Organized and readable output](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)
+
+## Constraints
+
+The following constraints are hard requirements for this project:
+
+* The user interface will be console-based.
+* The application must use the latest version of .NET, which is currently .NET 10.
+* The application must be a terminal application.
+* The system should be simple enough for daycare staff to use without technical training.
+
+## Prioritization
+
+The use cases and requirements are prioritized based on child safety, daily daycare operations, and project scope.
+
+### High Priority
+
+The highest priority items are the features related to attendance, staff-to-child ratio checks, allergy warnings, and pickup authorization. These are high priority because they directly affect child safety and daily daycare decisions.
+
+High priority use cases:
+
+* UC-1: Check Daily Attendance
+* UC-2: Verify Staff-to-Child Ratio
+* UC-3: Check Allergy Information Before Meals
+* UC-4: Verify Pickup Permission
+
+High priority functional requirements:
+
+* FR-1: View daily attendance list
+* FR-2: Search for a child in the attendance list
+* FR-3: Enter number of children and staff
+* FR-4: Display ratio status
+* FR-5: Store child allergy information
+* FR-6: Display allergy warnings
+* FR-7: Store approved pickup contacts
+* FR-8: Verify pickup authorization
+
+High priority non-functional requirements:
+
+* NFR-1: Simple terminal usability
+* NFR-3: Accurate ratio calculation
+* NFR-4: Clear warning messages
+* NFR-5: Reliable safety information
+
+### Medium Priority
+
+The medium priority items are still important, but they are less urgent than the safety-related checks. The daily summary is useful for reviewing the day, but it does not need to happen before every immediate safety decision.
+
+Medium priority use case:
+
+* UC-5: Review Daily Summary
+
+Medium priority functional requirements:
+
+* FR-9: Generate daily summary
+* FR-10: Display important daily warnings
+
+Medium priority non-functional requirements:
+
+* NFR-2: Fast search response time
+* NFR-6: Data privacy
+* NFR-7: Organized and readable output
+
+### Prioritization Reasoning
+
+Attendance, allergy warnings, staff ratio checks, and pickup authorization are prioritized first because they help prevent the most serious daycare problems. These features support immediate decisions that staff need to make during the day. The daily summary is prioritized lower because it is mainly used for review at the end of the day, not for urgent decisions. Non-functional requirements such as usability, clear warnings, reliable information, and accurate calculations are important because the system needs to be easy to use and trustworthy in a busy daycare environment.
+
+## Prototype
+
+The prototype shows the overall console-based application flow for Claire's Daycare Manager.
+
+Prototype page: [[Claire's Daycare Manager Prototype](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/wiki/Claire's-Daycare-Manager-Prototype)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/wiki/Claire's-Daycare-Manager-Prototype)
