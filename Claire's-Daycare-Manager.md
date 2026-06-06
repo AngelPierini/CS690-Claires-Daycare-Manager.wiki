@@ -30,10 +30,10 @@ A daycare staff member checks whether a child is scheduled to attend on a specif
 
 **Related Requirements:**
 
-* FR-1: View daily attendance list
-* FR-2: Search for a child in the attendance list
-* NFR-1: Simple terminal usability
-* NFR-2: Fast search response time
+* [[FR-1: View daily attendance list](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/1)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/1)
+* [[FR-2: Search for a child in the attendance list](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/2)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/2)
+* [[NFR-1: Simple terminal usability](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)
+* [[NFR-2: Fast search response time](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/12)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/12)
 
 ---
 
@@ -54,10 +54,10 @@ Before starting a group activity, a staff member checks whether the number of st
 
 **Related Requirements:**
 
-* FR-3: Enter number of children and staff
-* FR-4: Display ratio status
-* NFR-3: Accurate ratio calculation
-* NFR-4: Clear warning messages
+* [[FR-3: Enter number of children and staff](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/3)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/3)
+* [[FR-4: Display ratio status](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/4)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/4)
+* [[NFR-3: Accurate ratio calculation](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/13)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/13)
+* [[NFR-4: Clear warning messages](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)
 
 ---
 
@@ -77,10 +77,10 @@ Before serving a meal or snack, a staff member checks whether any child has alle
 
 **Related Requirements:**
 
-* FR-5: Store child allergy information
-* FR-6: Display allergy warnings
-* NFR-4: Clear warning messages
-* NFR-5: Reliable safety information
+* [[FR-5: Store child allergy information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/5)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/5)
+* [[FR-6: Display allergy warnings](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/6)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/6)
+* [[NFR-4: Clear warning messages](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)
+* [[NFR-5: Reliable safety information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)
 
 ---
 
@@ -101,10 +101,10 @@ Before releasing a child, a staff member checks whether the person picking up th
 
 **Related Requirements:**
 
-* FR-7: Store approved pickup contacts
-* FR-8: Verify pickup authorization
-* NFR-5: Reliable safety information
-* NFR-6: Data privacy
+* [[FR-7: Store approved pickup contacts](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/7)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/7)
+* [[FR-8: Verify pickup authorization](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/8)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/8)
+* [[NFR-5: Reliable safety information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)
+* [[NFR-6: Data privacy](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)
 
 ---
 
@@ -123,34 +123,34 @@ At the end of the day, Claire reviews a summary of important daycare information
 
 **Related Requirements:**
 
-* FR-9: Generate daily summary
-* FR-10: Display important daily warnings
-* NFR-1: Simple terminal usability
-* NFR-7: Organized and readable output
+* [[FR-9: Generate daily summary](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/9)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/9)
+* [[FR-10: Display important daily warnings](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/10)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/10)
+* [[NFR-1: Simple terminal usability](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)
+* [[NFR-7: Organized and readable output](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)
 
 ## Functional Requirements
 
 Functional requirements are listed as GitHub issues.
 
-* FR-1: View daily attendance list
-* FR-2: Search for a child in the attendance list
-* FR-3: Enter number of children and staff
-* FR-4: Display ratio status
-* FR-5: Store child allergy information
-* FR-6: Display allergy warnings
-* FR-7: Store approved pickup contacts
-* FR-8: Verify pickup authorization
-* FR-9: Generate daily summary
-* FR-10: Display important daily warnings
+* [[FR-1: View daily attendance list](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/1)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/1)
+* [[FR-2: Search for a child in the attendance list](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/2)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/2)
+* [[FR-3: Enter number of children and staff](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/3)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/3)
+* [[FR-4: Display ratio status](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/4)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/4)
+* [[FR-5: Store child allergy information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/5)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/5)
+* [[FR-6: Display allergy warnings](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/6)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/6)
+* [[FR-7: Store approved pickup contacts](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/7)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/7)
+* [[FR-8: Verify pickup authorization](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/8)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/8)
+* [[FR-9: Generate daily summary](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/9)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/9)
+* [[FR-10: Display important daily warnings](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/10)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/10)
 
 ## Non-Functional Requirements
 
 Non-functional requirements are listed as GitHub issues.
 
-* NFR-1: Simple terminal usability
-* NFR-2: Fast search response time
-* NFR-3: Accurate ratio calculation
-* NFR-4: Clear warning messages
-* NFR-5: Reliable safety information
-* NFR-6: Data privacy
-* NFR-7: Organized and readable output
+* [[NFR-1: Simple terminal usability](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/11)
+* [[NFR-2: Fast search response time](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/12)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/12)
+* [[NFR-3: Accurate ratio calculation](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/13)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/13)
+* [[NFR-4: Clear warning messages](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/14)
+* [[NFR-5: Reliable safety information](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/15)
+* [[NFR-6: Data privacy](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/16)
+* [[NFR-7: Organized and readable output](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)](https://github.com/AngelPierini/CS690-Claires-Daycare-Manager/issues/17)
