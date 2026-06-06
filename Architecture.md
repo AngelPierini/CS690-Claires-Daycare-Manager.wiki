@@ -2,6 +2,8 @@ This page shows the architecture design for Claire's Daycare Manager. The system
 
 ## Architecture Diagram
 
+This architecture diagram was created using Mermaid in GitHub Wiki as an equivalent to Excalidraw.
+
 ```mermaid id="7f2shp"
 flowchart TD
     A[User: Claire or Daycare Staff] --> B[Console User Interface]
