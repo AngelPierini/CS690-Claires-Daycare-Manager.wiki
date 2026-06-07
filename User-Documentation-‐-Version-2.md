@@ -1,5 +1,3 @@
-# User Documentation
-
 This page explains how to use Version 2 of Claire's Daycare Manager.
 
 Claire's Daycare Manager is a console-based application for a small daycare center. Version 2 allows daycare staff to view the daily attendance list, check whether a child is scheduled for the day, verify staff-to-child ratios, check allergy information, verify pickup permissions, generate a daily summary, display important daily warnings, add a new child record, and view all children stored in the system.
